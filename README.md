@@ -2,6 +2,17 @@
 
 A comprehensive iOS app for learning guitar chords with interactive diagrams, built with SwiftUI.
 
+## Screenshots
+
+<div align="center">
+  <img src="screenshots/main-interface.png" alt="Main Interface" width="250"/>
+  <img src="screenshots/search-filtering.png" alt="Search & Filtering" width="250"/>
+  <img src="screenshots/chord-details.png" alt="Chord Details" width="250"/>
+  <img src="screenshots/help-screen.png" alt="Help Screen" width="250"/>
+</div>
+
+*Main interface showing chord library, search & filtering capabilities, chord details view, and built-in help system*
+
 ## Features
 
 ### 🎸 Extensive Chord Library
